@@ -1,0 +1,181 @@
+*title The Last Camp Tour
+*author Your Name
+*scene_list
+  startup
+
+*create survival_points 0
+
+You are about to leave the camp, where you spent almost the whole summer as a counselor. It is time to say goodbye to this place. You probably will come back next year, although waiting almost 10 months won’t be fun.
+
+Wanting to say goodbye properly, you decided to go on one last tour around the camp.
+
+Where do you want to go first?
+*choice
+  # Walk to the lake.
+    *goto lake
+  # Go to the cafeteria.
+    *goto cafeteria
+
+*label lake
+The weather is relaxing, although it is hard to enjoy this amazing sunset. The sky is full of colors; the eye-catching mix of purple and orange became your personal favorite from now on.
+
+As you reach your destination, you can now feel how much you love this place. Peace and the quiet surface of the water are decorated with floating boats near the bridge.
+
+Soothing vibes of this place make you relaxed but also grateful. You made the perfect choice. But suddenly you hear a howl-ish sound deep down from the forest.
+
+What do you do?
+*choice
+  # Go check it out.
+    *goto investigate_sound
+  # Stay by the lake enjoying the view and ignore the weird sound.
+    *goto ignore_sound_lake
+
+*label cafeteria
+You choose the trip to the cafeteria. You can’t go back home with an empty stomach. Now you must go along the path near the forest.
+
+The path is clear and calm, the birds are humming on the trees, some of them are flying close to yourself, which is weird enough to get a little bit anxious. It is not usual for them to do that, but you are trying to ignore it and go forward.
+
+You enjoy a short walk and the amazing sunset which keeps you company. As you reach the building, you smell your favorite meal.
+
+You rush into the cafeteria and immediately get a portion of food. The room is empty so you can enjoy your meal quietly. But suddenly you hear a howl-ish sound deep down from the forest.
+
+What do you do?
+*choice
+  # Go check it out.
+    *goto investigate_sound
+  # Stay inside and ignore the weird sound.
+    *goto ignore_sound_cafe
+
+*label investigate_sound
+You decided to check the weird sound. As you get deeper into the woods, you start swearing at yourself for not getting something warmer than a T-shirt.
+
+You start questioning your choice as fast as you hear another howl, but it is way louder than the first time. It is also worth noting that it’s getting dark. The sun is already down, and you can see almost nothing.
+
+*choice
+  # Keep going.
+    *goto deep_woods
+  # Get back to the safe place.
+    *goto retreat_building
+
+*label ignore_sound_lake
+The sun is down, which means it is time to get back to the parking lot and drive away.
+
+You do as you thought. The walk to your car isn’t long, although after hearing the howl you are a little bit anxious, so you speed up slightly. As you reach the car you get into your red Cadillac (Fiat Panda, but still in red color).
+
+Unfortunately, your engine is not working. You tried multiple times to start it, but something is wrong. You get out to check if you are even able to fix it. Turns out, the ignition system is completely wrecked. So, you must stay at the camp till another day.
+
+You don’t even have a telephone with you to call someone for help. Everyone has already left, so it is your only choice.
+
+*choice
+  # Stay in the car.
+    *goto car_sleep
+  # Go camping and make a campfire.
+    *goto campfire
+
+*label ignore_sound_cafe
+As you eat your meal, enjoying the empty cafeteria, you decide to take a walk around the main building, where the cafeteria is located.
+
+You start sightseeing the old wooden house, which is made specifically for organizing camps like this. The first room you visit is the art classroom. You love this activity at the camp. It was relaxing and all the campers could learn something.
+
+As you reach another room which was basically a lumber room with multiple paintings and handworks made by kids, you suddenly hear another howl but way louder. But this time, with the sound of some animal, you hear crashes of wooden doors.
+
+The first thing you can think of is that the animal invaded the main building. As you hear steps of something big, you are convinced that the creature is inside.
+
+*choice
+  # Hide.
+    *goto hide_closet
+  # Run away.
+    *goto run_building
+
+*label deep_woods
+You decided to keep going. As you approach a few steps forward, you hear the steps of something big.
+
+You are scared, you perfectly know that the animal is close to you, but the only thing you can do is stand. You freeze; you can’t do a thing.
+
+*choice
+  # Hide behind the tree in the bush and stay quiet.
+    *goto hide_bush
+  # Start running.
+    *goto run_lake
+
+*label retreat_building
+You decided to get back to a safe place. As you reach the main building you feel relief, but still unfulfilled with saying goodbye to the camp so you decide to take a walk around the main building, where the cafeteria is located.
+
+You start sightseeing the old wooden house. The first room you visit is the art classroom. Even the counselors were having fun during this class.
+
+As you reach another room, you suddenly hear another howl but way louder. But this time with the sound of some animal you hear crashes of wooden doors.
+
+The first thing you can think of is that the animal invaded the main building. As you hear steps of something big, you are convinced that the creature is inside.
+
+*choice
+  # Hide.
+    *goto hide_closet
+  # Run away.
+    *goto run_building
+
+*label car_sleep
+You decided to stay at the unworking car. You are scanning the forest through the front window, but after a while of not seeing anything or hearing, you feel a little bit sleepy.
+
+Nothing is trying to interrupt you from a short nap, so you slowly close your eyes. You fell asleep.
+
+The night was calm; nothing woke you up. But the moment you open your eyes and see the rising sun in front of you is the best feeling ever. First thing you do after waking up is reach the telephone booth and make a call to the mechanic. You leave the camp a few hours later.
+
+*page_break Congratulations, you survived. HAPPY ENDING!
+*ending
+
+*label campfire
+You decided to camp and make a campfire. You take the most necessary things like matches, flashlight, blanket and something to eat and drink.
+
+As you get everything from your car, you go to the campsite. You pick wood on the way. You reach your destination, but suddenly you hear another howl, way closer than before.
+
+You get scared, although you decide to still make a campfire with hope the animal gets afraid of it. It is not easy to catch wood with fire because the wood is wet.
+
+As you get closer to getting the fire, you hear the roar directly in your ear. You drop your matches on the ground; you turn around and see this huge creature about eight feet tall with enormous fangs and claws.
+
+It also doesn’t have any fur, which is weird and frightening. You don’t have time to run, the only thing you are able to do is blink and accept your fate.
+
+*page_break You die. BAD ENDING!
+*ending
+
+*label hide_closet
+You decided to hide. You start looking around you to find the best hiding spot. Even though as a kid you were the best hiding person, now the only reasonable place is the wardrobe.
+
+You immediately jump in and start trying to be as quiet as possible. Hoping the animal won’t find you. Although the steps you hear are getting closer and closer.
+
+Unfortunately, the animal gets into the room you are hiding in. Despite the lack of daylight, you can see the posture of the creature. It was about eight feet tall with enormous fangs and claws. It also doesn’t have any fur.
+
+You are scared as hell, but the adrenaline makes you tremendously quiet. The creature comes closer to the closet but is distracted by another weird noise similar to breaking glass. It leaves the room and you feel relief.
+
+However, you decide to stay in the closet till the morning. This night was sleepless, but you survived.
+
+*page_break HAPPY ENDING!
+*ending
+
+*label run_building
+You decided to run away. As you start your run for life, the creature notices you. The chase began. You are as fast as possible; your heart is pounding like never before.
+
+But the breath of the creature, you can feel it on your neck. You approach another few steps when the curiosity of the “animal” appearance overcomes the logical thinking.
+
+You turn your head around, but suddenly you slip and fall. The last thing you see is the creature. It is about eight feet tall with enormous fangs and claws. It also doesn’t have any fur. The next second you die.
+
+*page_break BAD ENDING!
+*ending
+
+*label hide_bush
+You decided to hide in the bush. Unfortunately, you make a lot of noise. The animal sees you immediately, even though you try to run the creature gets you.
+
+The only thing you see in the moonlight is an eight feet tall thing. With enormous fangs and claws. It also doesn’t have any fur.
+
+You are trying to wiggle out of the strong grip of the creature, but it doesn’t work.
+
+*page_break You died. BAD ENDING!
+*ending
+
+*label run_lake
+You decided to run. You start to run for your life. The chase began. As you run forward for a while, you notice that you were going in the wrong direction the whole time.
+
+You are by the lake but sounds of roars and steps are getting closer to you. The only right decision is to jump into the water hoping the animal cannot swim.
+
+You turn around to check if the animal is nearby. It is. It is a creature about eight feet tall with enormous fangs and claws. It also doesn’t have any fur.
+
+So, you jump into the water and swim as fast as you can to the nearest boat you find. You climb onto it.
